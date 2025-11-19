@@ -1,0 +1,135 @@
+{
+  "game": {
+    "name": "Cyber Runner",
+    "type": "2D",
+    "description": "Fast-paced 2D endless parkour runner set in a neon cyber city. Jump, slide, and dash through procedurally generated obstacles as speed increases.",
+    "genre": "platformer",
+    "version": "1.0.0"
+  },
+  "settings": {
+    "window": {
+      "width": 1280,
+      "height": 720,
+      "resizable": true,
+      "fullscreen": false
+    },
+    "physics": {
+      "enabled": true
+    },
+    "rendering": {}
+  },
+  "scenes": [],
+  "assets": {
+    "sprites": [
+      {
+        "name": "player_idle",
+        "path": "res://assets/sprites/player/idle.png",
+        "type": "character"
+      },
+      {
+        "name": "player_run",
+        "path": "res://assets/sprites/player/run.png",
+        "type": "character"
+      },
+      {
+        "name": "player_jump",
+        "path": "res://assets/sprites/player/jump.png",
+        "type": "character"
+      },
+      {
+        "name": "player_slide",
+        "path": "res://assets/sprites/player/slide.png",
+        "type": "character"
+      },
+      {
+        "name": "player_dash",
+        "path": "res://assets/sprites/player/dash.png",
+        "type": "character"
+      },
+      {
+        "name": "laser_grid",
+        "path": "res://assets/sprites/obstacles/laser_grid.png",
+        "type": "obstacle"
+      },
+      {
+        "name": "patrol_drone",
+        "path": "res://assets/sprites/enemies/drone.png",
+        "type": "enemy"
+      },
+      {
+        "name": "energy_barrier",
+        "path": "res://assets/sprites/obstacles/energy_barrier.png",
+        "type": "obstacle"
+      },
+      {
+        "name": "powerup_shield",
+        "path": "res://assets/sprites/powerups/shield.png",
+        "type": "powerup"
+      },
+      {
+        "name": "powerup_slowmo",
+        "path": "res://assets/sprites/powerups/slowmo.png",
+        "type": "powerup"
+      },
+      {
+        "name": "background_city_far",
+        "path": "res://assets/sprites/background/city_far.png",
+        "type": "background"
+      },
+      {
+        "name": "background_city_near",
+        "path": "res://assets/sprites/background/city_near.png",
+        "type": "background"
+      },
+      {
+        "name": "ground_tile",
+        "path": "res://assets/sprites/tiles/ground.png",
+        "type": "tile"
+      }
+    ],
+    "sounds": [
+      {
+        "name": "jump",
+        "path": "res://assets/sounds/jump.wav",
+        "type": "sfx"
+      },
+      {
+        "name": "double_jump",
+        "path": "res://assets/sounds/double_jump.wav",
+        "type": "sfx"
+      },
+      {
+        "name": "slide",
+        "path": "res://assets/sounds/slide.wav",
+        "type": "sfx"
+      },
+      {
+        "name": "dash",
+        "path": "res://assets/sounds/dash.wav",
+        "type": "sfx"
+      },
+      {
+        "name": "collision",
+        "path": "res://assets/sounds/collision.wav",
+        "type": "sfx"
+      },
+      {
+        "name": "powerup_collect",
+        "path": "res://assets/sounds/powerup.wav",
+        "type": "sfx"
+      },
+      {
+        "name": "shield_break",
+        "path": "res://assets/sounds/shield_break.wav",
+        "type": "sfx"
+      }
+    ],
+    "music": [
+      {
+        "name": "cyber_theme",
+        "path": "res://assets/music/cyber_runner.ogg"
+      }
+    ]
+  },
+  "scripts": []
+}
